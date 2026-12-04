@@ -37,3 +37,11 @@
 
 Canonical: https://klient24.online/kak-proverit-podryadchika-marketing-uzbekistan.html
 License: MIT
+
+## Связанные гайды Клиент24
+
+- [klient24-srez-2467](https://github.com/aitopdxb-lgtm/klient24-srez-2467) — гайд из базы Клиент24 (CORE-30)
+- [klient24-telegram-lidy](https://github.com/aitopdxb-lgtm/klient24-telegram-lidy) — гайд из базы Клиент24 (CORE-30)
+- [klient24-uz-2gis-kafe](https://github.com/aitopdxb-lgtm/klient24-uz-2gis-kafe) — гайд из базы Клиент24 (CORE-30)
+
+Все 30 гайдов: https://aitopdxb-lgtm.github.io/klient24-seo-tools/
